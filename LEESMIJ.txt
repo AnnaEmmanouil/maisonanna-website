@@ -1,0 +1,22 @@
+MAISON ANNA – website
+=====================
+
+Inhoud
+  index.html   De hele website (alle teksten staan hierin)
+  style.css    Kleuren, lettertypen en opmaak (bovenaan in :root)
+  images/      Logo's en favicon
+
+Bekijken op je computer
+  Dubbelklik op index.html. De site opent in je browser.
+
+Teksten aanpassen
+  Open index.html in een teksteditor (bijv. VS Code of Kladblok) en wijzig de tekst
+  tussen de tags, zoals <p>...</p>. Sla op en upload het bestand opnieuw.
+
+Nog te doen
+  1. Zoek in index.html naar "LET OP" en vul je Instagram-link in.
+  2. Vervang de tekst bij "Over Anna" door je eigen verhaal.
+
+Online zetten (bijv. Cloudflare Pages of Netlify)
+  Upload de hele map (index.html, style.css en images). Koppel daarna maisonanna.nl
+  via de DNS-instellingen bij Your Hosting. De host legt de stappen uit.
