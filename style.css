@@ -81,7 +81,7 @@ p { margin: 0; max-width: 34rem; }
 .knop:hover { background: transparent; color: var(--bordeaux); }
 
 /* De boog verwijst naar nissen en deuropeningen in klassieke interieurs.
-   Later kun je hier een foto in zetten (zie README). */
+   Later kun je hier een foto in zetten (zie index.html). */
 .boog {
   background: var(--lavendel);
   border-radius: 999px 999px 0 0;
@@ -113,6 +113,18 @@ p { margin: 0; max-width: 34rem; }
 .waarden h3 { margin-bottom: 0.75rem; }
 .waarden > div { border-top: 1px solid var(--bordeaux); padding-top: 1.5rem; }
 
+/* ---------- Sfeerbeelden (staat klaar, zie index.html) ---------- */
+.sfeer-raster {
+  list-style: none; margin: clamp(2.5rem, 5vw, 4rem) 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+.sfeer-raster img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.sfeer-raster li:first-child img { border-radius: 999px 999px 0 0; }
+
+/* ---------- 404 ---------- */
+.niet-gevonden { min-height: 60vh; display: grid; align-items: center; }
+.niet-gevonden p { margin-top: 1.5rem; }
+
 /* ---------- Over ---------- */
 .over { background: var(--lavendel); }
 .over .wrap {
@@ -140,6 +152,7 @@ p { margin: 0; max-width: 34rem; }
   .boog { justify-self: start; width: min(100%, 20rem); }
   .diensten li { grid-template-columns: 1fr; gap: 0.5rem; }
   .waarden { grid-template-columns: 1fr; }
+  .sfeer-raster { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 38rem) {
   .kop .wrap { flex-direction: column; align-items: flex-start; gap: 1rem; }

@@ -3,20 +3,30 @@ MAISON ANNA – website
 
 Inhoud
   index.html   De hele website (alle teksten staan hierin)
+  404.html     Pagina die bezoekers zien bij een verkeerde link
   style.css    Kleuren, lettertypen en opmaak (bovenaan in :root)
-  images/      Logo's en favicon
+  CNAME        Het domein (maisonanna.nl). Niet weghalen.
+  images/      Logo's, favicon en deelplaatje.jpg (voorbeeld bij gedeelde links)
 
 Bekijken op je computer
   Dubbelklik op index.html. De site opent in je browser.
 
 Teksten aanpassen
-  Open index.html in een teksteditor (bijv. VS Code of Kladblok) en wijzig de tekst
-  tussen de tags, zoals <p>...</p>. Sla op en upload het bestand opnieuw.
+  Open index.html op GitHub (potloodje) of in een teksteditor en wijzig de tekst
+  tussen de tags, zoals <p>...</p>. Na opslaan (commit) staat het binnen een paar
+  minuten online.
 
-Nog te doen
-  1. Zoek in index.html naar "LET OP" en vul je Instagram-link in.
-  2. Vervang de tekst bij "Over Anna" door je eigen verhaal.
+Sfeerbeelden toevoegen
+  In index.html staat een sectie "Mijn stijl" klaar die nog uit staat. De uitleg
+  staat erboven (zoek op SFEERBEELDEN).
 
-Online zetten (bijv. Cloudflare Pages of Netlify)
-  Upload de hele map (index.html, style.css en images). Koppel daarna maisonanna.nl
-  via de DNS-instellingen bij Your Hosting. De host legt de stappen uit.
+Online
+  De site draait op GitHub Pages en is gekoppeld aan maisonanna.nl.
+  DNS-instellingen bij Your Hosting:
+    maisonanna.nl      A      185.199.108.153
+    maisonanna.nl      A      185.199.109.153
+    maisonanna.nl      A      185.199.110.153
+    maisonanna.nl      A      185.199.111.153
+    www                CNAME  annaemmanouil.github.io
+  Andere A-records of AAAA-records voor maisonanna.nl en www verwijderen.
+  Daarna op GitHub: Settings > Pages > "Enforce HTTPS" aanvinken.
