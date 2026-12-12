@@ -86,7 +86,12 @@ img { display: block; max-width: 100%; height: auto; }
 .lavendel { background: var(--lavendel); }
 
 /* ---------- Voet ---------- */
-.voet { padding: 0 2rem 1.75rem; text-align: center; font-size: 0.8125rem; color: var(--blush-zacht); }
+.voet {
+  padding: 0 2rem 1.75rem;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.5rem;
+  font-size: 0.8125rem; color: var(--blush-zacht);
+}
+.liefde em { font-family: var(--serif); font-size: 1.1em; color: var(--lavendel); }
 
 /* ---------- 404 ---------- */
 .niet-gevonden { flex: 1; display: grid; place-items: center; padding: 3rem 2rem; text-align: center; }
