@@ -2,11 +2,11 @@ MAISON ANNA – website
 =====================
 
 Inhoud
-  index.html   De hele website (alle teksten staan hierin)
+  index.html   De landingspagina (alle teksten staan hierin)
   404.html     Pagina die bezoekers zien bij een verkeerde link
   style.css    Kleuren, lettertypen en opmaak (bovenaan in :root)
   CNAME        Het domein (maisonanna.nl). Niet weghalen.
-  images/      Logo's, monogram, favicon en deelplaatje.jpg (voorbeeld bij gedeelde links)
+  images/      Logo, favicon en deelplaatje.jpg (voorbeeld bij gedeelde links)
 
 Bekijken op je computer
   Dubbelklik op index.html. De site opent in je browser.
@@ -17,10 +17,8 @@ Teksten aanpassen
   minuten online.
 
 Foto's toevoegen
-  Groot sfeerbeeld: nu staat daar het monogram. Zoek in index.html op
-  "Groot sfeerbeeld" voor de uitleg.
-  Drie sfeerbeelden: die rij staat klaar maar nog uit. Zoek in index.html op
-  SFEERBEELDEN voor de uitleg.
+  De tegels links en rechts zijn een moodboard. Zoek in index.html op
+  MOODBOARD-TEGELS voor de uitleg hoe je er een foto in zet.
 
 Online
   De site draait op GitHub Pages en is gekoppeld aan maisonanna.nl.
