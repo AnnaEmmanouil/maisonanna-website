@@ -46,7 +46,7 @@ img { display: block; max-width: 100%; height: auto; }
 .midden h1 img { width: 16.25rem; max-width: 80%; margin: 0 auto; }
 .zin {
   margin: 2.25rem auto 0; max-width: 20rem;
-  font-family: var(--serif); font-size: 1.625rem; line-height: 1.25;
+  font-family: var(--serif); font-size: 2rem; line-height: 1.2;
 }
 .zin em { color: var(--lavendel); }
 .knop {
@@ -58,6 +58,8 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .knop:hover { background: transparent; color: var(--blush); }
 .handle { margin: 0.875rem 0 0; font-size: 0.875rem; color: var(--blush-zacht); }
+.handle a { color: inherit; text-underline-offset: 0.2em; }
+.handle a:hover { color: var(--lavendel); }
 
 /* ---------- Tegels ---------- */
 .tegel {
